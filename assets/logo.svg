@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Duranki</title>
+  <desc id="desc">Two independent planes joined by a central geometric link, representing the bond between worlds.</desc>
+  <g transform="translate(0 26)" stroke="#0D9488" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M160 4 215 32 160 60 105 32Z M160 48 215 76 160 104 105 76Z" stroke-width="2.5"/>
+    <path d="M105 32V76 M215 32V76 M160 4V104" stroke-width="1.5" stroke-dasharray="3 5" opacity=".5"/>
+    <path d="M160 32 180 54 160 76 140 54Z" stroke-width="3"/>
+    <path d="M55 54H140 M180 54H265" stroke-width="1.5" opacity=".55"/>
+    <circle cx="55" cy="54" r="3"/>
+    <circle cx="265" cy="54" r="3"/>
+    <circle cx="160" cy="32" r="3.5" fill="#0D9488" stroke="none"/>
+    <circle cx="160" cy="76" r="3.5" fill="#0D9488" stroke="none"/>
+    <circle cx="160" cy="54" r="5" fill="#0D9488" stroke="none"/>
+  </g>
+</svg>
