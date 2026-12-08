@@ -1,0 +1,61 @@
+# Go build artifacts
+/bin/
+/build/
+/dist/
+/out/
+/duranki
+/duranki.exe
+/duranki-*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+*.pprof
+/coverage.out
+/coverage.html
+/coverage/
+/go.work
+/go.work.sum
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+.TemporaryItems
+.VolumeIcon.icns
+
+# Local IDE and editor state
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+__debug_bin*
+
+# Local runtime configuration and credentials
+/config.toml
+/config.local.toml
+/configs/*.local.toml
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*.key.pem
+/secrets/
+
+# Local runtime output
+/logs/
+/tmp/
+*.log
+*.pid
+*.sock
