@@ -29,7 +29,7 @@ install: build
 
 .PHONY: test
 test:
-	CGO_ENABLED=$(CGO_ENABLED) GOOS=$(GOOS) GOARCH=$(GOARCH) go test -race -count=1 ./...
+	CGO_ENABLED=1 GOOS=$(GOOS) GOARCH=$(GOARCH) go test -race -count=1 ./...
 
 .PHONY: clean
 clean:
